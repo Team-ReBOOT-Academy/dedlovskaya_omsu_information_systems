@@ -1,5 +1,5 @@
 # dedlovskaya_omsu_information_systems
-Сервис торговой стратегии
+Сервис торговой стратегии для учебной платформы Teacher Trading Platform (https://omsu.7bits.it).
 
 Назначение: Сервис предназначен для создания торговых рекомендаций
 
